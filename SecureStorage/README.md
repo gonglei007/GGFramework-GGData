@@ -1,6 +1,8 @@
-# Core Secure Storage
+# GGData SecureStorage (experimental)
 
-Optional Unity package for Windows, Android and iOS. Install Core Persistence 0.1.0-preview.2 first.
+[Dual-package installation](../README.md#安装与迁移). No independent release yet. The Windows tests include interrupted migration of .backup and .tmp. The preserveSource predicate receives each physical name including its suffix. Keep this policy consistent across restarts.
+
+Optional Unity package for Windows, Android and iOS. Install GGData Persistence 0.1.0-preview.2 first.
 Create one SecureDirectory per private, app-owned root and key alias. Use FileAt with stable,
 case-sensitive relative paths separated by forward slashes. Call on the Unity thread.
 The alias must stay constant across app upgrades. Keep the installation key record with its directory.

@@ -1,0 +1,48 @@
+{
+  "dependencies": {
+    "com.gonglei.ggframework.core.persistence": {
+      "version": "file:../../Persistence",
+      "depth": 0,
+      "source": "local",
+      "dependencies": {}
+    },
+    "com.gonglei.ggframework.core.securestorage": {
+      "version": "file:../../SecureStorage",
+      "depth": 0,
+      "source": "local",
+      "dependencies": {
+        "com.unity.modules.androidjni": "1.0.0",
+        "com.gonglei.ggframework.core.persistence": "0.1.0-preview.2"
+      }
+    },
+    "com.unity.ext.nunit": {
+      "version": "2.1.1",
+      "depth": 1,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "com.unity.test-framework": {
+      "version": "1.9.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.ext.nunit": "2.1.0",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      }
+    },
+    "com.unity.modules.androidjni": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.jsonserialize": "1.0.0"
+      }
+    },
+    "com.unity.modules.jsonserialize": {
+      "version": "1.0.0",
+      "depth": 1,
+      "source": "builtin",
+      "dependencies": {}
+    }
+  }
+}

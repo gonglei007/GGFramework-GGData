@@ -1,6 +1,8 @@
-# Core Persistence (preview)
+# GGData Persistence (preview)
 
-`com.gonglei.ggframework.core.persistence` is an optional UPM package for Unity 2021.3 or newer. In Unity's Package Manager, choose **Add package from disk** and open `Optional~/Persistence/package.json` in a checkout of this repository.
+[Git installation and migration](../README.md#安装与迁移) · [Release notes](../CHANGELOG.md)
+
+`com.gonglei.ggframework.core.persistence` is an optional UPM package for Unity 2021.3 or newer. In Unity's Package Manager, choose **Add package from disk** and open `Persistence/package.json` in a checkout of this repository.
 
 ## Compare and exchange raw text
 
@@ -43,7 +45,7 @@ flowchart TD
 
 Install Unity Test Framework, add `com.gonglei.ggframework.core.persistence` to the project's `Packages/manifest.json` top-level `testables` array and run the **Edit Mode** tests from `GGFramework.Core.Persistence.Tests`. The tests use temporary files and cover legacy backup bytes, exclusive locking, stale values, failed writes and retry.
 
-All 16 Edit Mode tests in this package passed on Windows in Unity 2021.3.45f1 and Unity 6000.3.13f1.
+The 17 current tests include the profile and pending-operation contract. The earlier 16 file tests passed on Windows in Unity 2021.3.45f1 and Unity 6000.3.13f1.
 
 The [November 2026 validation record](validation-20261120.md) describes an earlier archived build, including game and emulator coverage.
 

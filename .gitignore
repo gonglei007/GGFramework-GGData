@@ -9,5 +9,4 @@ UserSettings/
 Validation/Build/
 Validation/ProjectSettings/*
 !Validation/ProjectSettings/ProjectVersion.txt
-Validation/Packages/packages-lock.json
 Validation/Assets/Smoke.unity*
