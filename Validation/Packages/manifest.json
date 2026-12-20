@@ -3,10 +3,12 @@
     "com.gonglei.ggframework.core.persistence": "file:../../Persistence",
     "com.gonglei.ggframework.core.securestorage": "file:../../SecureStorage",
     "com.unity.test-framework": "1.6.0",
-    "com.unity.modules.androidjni": "1.0.0"
+    "com.unity.modules.androidjni": "1.0.0",
+    "com.gonglei.ggframework.ggdata.config": "file:../../Config"
   },
   "testables": [
     "com.gonglei.ggframework.core.persistence",
-    "com.gonglei.ggframework.core.securestorage"
+    "com.gonglei.ggframework.core.securestorage",
+    "com.gonglei.ggframework.ggdata.config"
   ]
 }

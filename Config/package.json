@@ -1,0 +1,13 @@
+{
+  "name": "com.gonglei.ggframework.ggdata.config",
+  "version": "0.1.0-preview.1",
+  "displayName": "GGFramework Data Config",
+  "description": "Typed JSON configuration, indexed lookups, validation and atomic snapshot replacement.",
+  "unity": "2021.3",
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.2"
+  },
+  "author": {
+    "name": "gonglei007"
+  }
+}

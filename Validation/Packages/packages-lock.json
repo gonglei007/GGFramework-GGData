@@ -15,11 +15,26 @@
         "com.gonglei.ggframework.core.persistence": "0.1.0-preview.2"
       }
     },
+    "com.gonglei.ggframework.ggdata.config": {
+      "version": "file:../../Config",
+      "depth": 0,
+      "source": "local",
+      "dependencies": {
+        "com.unity.nuget.newtonsoft-json": "3.2.2"
+      }
+    },
     "com.unity.ext.nunit": {
       "version": "2.1.1",
       "depth": 1,
       "source": "builtin",
       "dependencies": {}
+    },
+    "com.unity.nuget.newtonsoft-json": {
+      "version": "3.2.2",
+      "depth": 1,
+      "source": "registry",
+      "dependencies": {},
+      "url": "https://packages.unity.com"
     },
     "com.unity.test-framework": {
       "version": "1.9.0",

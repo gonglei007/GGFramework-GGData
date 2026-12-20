@@ -1,0 +1,11 @@
+{
+  "name": "GGFramework.GGData.Config.Runtime",
+  "rootNamespace": "GGFramework.GGData.Config",
+  "references": [],
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "Newtonsoft.Json.dll"
+  ],
+  "noEngineReferences": true,
+  "autoReferenced": true
+}

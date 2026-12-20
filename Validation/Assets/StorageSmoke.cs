@@ -1,12 +1,29 @@
 #if UNITY_STANDALONE_WIN && !UNITY_EDITOR
 using System;
 using System.IO;
+using GGFramework.GGData.Config;
 using GGFramework.Core.Persistence;
 using GGFramework.Core.SecureStorage;
 using UnityEngine;
 
 static class StorageSmoke
 {
+    sealed class Product
+    {
+        public string Id { get; set; }
+        public int Price { get; set; }
+    }
+
+    static void CheckConfig()
+    {
+        var table = new ConfigTable<Product>(x => x.Id, x => x.Price > 0 ? null : "Invalid price");
+        const string good = @"{""version"":""1"",""items"":[{""id"":""potion"",""price"":20}]}";
+        Require(table.TryReplace(good, out _) && table.Current.Get("potion").Price == 20);
+        var first = table.Current;
+        Require(!table.TryReplace(good.Replace("20", "-1"), out _) && first == table.Current);
+        Require(table.TryReplace(good.Replace("20", "30"), out _) && table.Current.Get("potion").Price == 30);
+    }
+
     static void Require(bool ok)
     {
         if (!ok) throw new InvalidOperationException("Storage regression failed");
@@ -19,6 +36,7 @@ static class StorageSmoke
         int code = 1;
         try
         {
+            CheckConfig();
             var args = Environment.GetCommandLineArgs();
             int index = Array.IndexOf(args, "--storage-result");
             if (index < 0) throw new ArgumentException("Missing report path");
@@ -50,7 +68,8 @@ static class StorageSmoke
             catch (IOException) { conflict = true; }
             Require(conflict && Open().FileAt("slot").Read() == "third");
             File.WriteAllLines(args[index + 1], new[] { "SUCCESS", "PASS: Stale write and backup",
-                "PASS: Interrupted migration", "PASS: Preserved sidecars", "PASS: Reopen and conflict" });
+                "PASS: Interrupted migration", "PASS: Preserved sidecars", "PASS: Reopen and conflict",
+                "PASS: Config lookup, rejected edit and replacement" });
             code = 0;
         }
         catch (Exception ex) { Debug.LogException(ex); }

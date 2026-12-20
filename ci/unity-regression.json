@@ -5,14 +5,14 @@
   "projectPath": "Validation",
   "stages": [
     {
-      "name": "storage-editmode",
+      "name": "data-editmode",
       "kind": "nunit",
       "platform": "EditMode",
-      "minimum": 22,
+      "minimum": 40,
       "graphics": false
     },
     {
-      "name": "storage-windows",
+      "name": "data-windows",
       "kind": "method",
       "method": "StoragePlayerBuild.Run",
       "quit": true,
@@ -20,12 +20,13 @@
       "reports": [
         {
           "source": "Logs/storage.txt",
-          "minimum": 4,
+          "minimum": 5,
           "required": [
             "Stale write and backup",
             "Interrupted migration",
             "Preserved sidecars",
-            "Reopen and conflict"
+            "Reopen and conflict",
+            "Config lookup, rejected edit and replacement"
           ]
         }
       ]
