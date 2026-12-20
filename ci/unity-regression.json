@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "unityVersion": "6000.7.0f1",
+  "repository": "gonglei007/GGFramework-GGData",
+  "projectPath": "Validation",
+  "stages": [
+    {
+      "name": "storage-editmode",
+      "kind": "nunit",
+      "platform": "EditMode",
+      "minimum": 22,
+      "graphics": false
+    },
+    {
+      "name": "storage-windows",
+      "kind": "method",
+      "method": "StoragePlayerBuild.Run",
+      "quit": true,
+      "graphics": false,
+      "reports": [
+        {
+          "source": "Logs/storage.txt",
+          "minimum": 4,
+          "required": [
+            "Stale write and backup",
+            "Interrupted migration",
+            "Preserved sidecars",
+            "Reopen and conflict"
+          ]
+        }
+      ]
+    }
+  ]
+}

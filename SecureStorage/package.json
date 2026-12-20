@@ -1,0 +1,11 @@
+{
+  "name": "com.gonglei.ggframework.core.securestorage",
+  "version": "0.1.0-preview.1",
+  "displayName": "GGFramework Core Secure Storage",
+  "description": "Platform-protected encrypted text files with resumable migration.",
+  "unity": "2021.3",
+  "dependencies": {
+    "com.unity.modules.androidjni": "1.0.0",
+    "com.gonglei.ggframework.core.persistence": "0.1.0-preview.2"
+  }
+}

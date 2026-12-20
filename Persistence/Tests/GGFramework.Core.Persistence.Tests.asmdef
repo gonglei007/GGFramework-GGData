@@ -1,0 +1,16 @@
+{
+  "name": "GGFramework.Core.Persistence.Tests",
+  "references": [
+    "GGFramework.Core.Persistence.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ]
+}

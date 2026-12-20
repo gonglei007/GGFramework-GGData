@@ -1,0 +1,10 @@
+{
+  "name": "com.gonglei.ggframework.core.persistence",
+  "version": "0.1.0-preview.2",
+  "displayName": "GGFramework Core Persistence",
+  "description": "Text compare-and-swap, profile paths, exclusive legacy claims and single pending operations.",
+  "unity": "2021.3",
+  "author": {
+    "name": "gonglei007"
+  }
+}

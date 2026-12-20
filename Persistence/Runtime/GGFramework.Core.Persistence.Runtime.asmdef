@@ -1,0 +1,14 @@
+{
+  "name": "GGFramework.Core.Persistence.Runtime",
+  "rootNamespace": "GGFramework.Core.Persistence",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true
+}

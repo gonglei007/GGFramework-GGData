@@ -1,0 +1,9 @@
+{
+  "name": "GGFramework.Core.SecureStorage.Runtime",
+  "rootNamespace": "GGFramework.Core.SecureStorage",
+  "references": [
+    "GGFramework.Core.Persistence.Runtime"
+  ],
+  "autoReferenced": true,
+  "noEngineReferences": false
+}
